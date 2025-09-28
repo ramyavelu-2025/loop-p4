@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Payroll System</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    label, input, select { margin: 10px 0; display: block; }
+    .result { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h2>🧾 Payroll Calculator</h2>
+
+  <label>Is Employee Active?
+    <select id="isActive">
+      <option value="true">Yes</option>
+      <option value="false">No</option>
+    </select>
+  </label>
+
+  <label>Monthly Salary (₹):
+    <input type="number" id="salary" min="0" />
+  </label>
+
+  <label>Years of Experience:
+    <input type="number" id="experience" min="0" />
+  </label>
+
+  <label>Department:
+    <select id="department">
+      <option value="1">IT</option>
+      <option value="2">HR</option>
+      <option value="3">Sales</option>
+    </select>
+  </label>
+
+  <label>Is Manager?
+    <select id="isManager">
+      <option value="true">Yes</option>
+      <option value="false">No</option>
+    </select>
+  </label>
+
+  <label>Is Permanent Employee?
+    <select id="isPermanent">
+      <option value="true">Yes</option>
+      <option value="false">No</option>
+    </select>
+  </label>
+
+  <button onclick="calculatePayroll()">Calculate Payroll</button>
+
+  <div class="result" id="output"></div>
+
+  <script src="./payroll.js">
+    
+  </script>
+</body>
+</html>
